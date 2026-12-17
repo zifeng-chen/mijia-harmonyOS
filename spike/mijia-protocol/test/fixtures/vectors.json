@@ -1,0 +1,36 @@
+{
+  "rc4_rfc": {
+    "key_utf8": "Key",
+    "plaintext_utf8": "Plaintext",
+    "cipher_hex": "bbf316e8d940af0ad3"
+  },
+  "nonce": {
+    "now_ms": 1765795200000,
+    "rand_hex": "0001020304050607",
+    "nonce": "AAECAwQFBgcBwRCg"
+  },
+  "request": {
+    "ssecurity": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+    "nonce": "AQIDBAUGBwgByKGy",
+    "uri": "/miotspec/prop/get",
+    "method": "POST",
+    "data": "{\"params\":[{\"did\":\"123\",\"siid\":2,\"piid\":1}],\"datasource\":1}",
+    "signed_nonce": "4IRrl0kB6s+cbs9EKm9H7sK5gmbjpV8UuzUrUAWGH1I=",
+    "rc4_hash": "YgIEDPo/f6x6J6Epgq7RAzJD/3M=",
+    "params": {
+      "data": "e9PNvp4Cl5+q+jolQ33jom8NW5evu+SkuOz5N/s3R7TkNQWc/aJg/8kr2AoyPVVMHkEatf34+dLn2MI=",
+      "rc4_hash__": "WZb0mqgzlcPu9hloKy/PtipGTvTc8ozMtazdYw==",
+      "signature": "hs2xh37VovzJlkmusfEQElhwlG4=",
+      "ssecurity": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+      "_nonce": "AQIDBAUGBwgByKGy"
+    }
+  },
+  "response": {
+    "ssecurity": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+    "nonce": "AQIDBAUGBwgByKGy",
+    "cipher_b64": "e9PesIgG2Na47EMsBGr/qjkVQ/3mqqLh/r2qfK4nTqTkNQac/aJg/8p6p1Z5MFAaRQNZ4uz0+JX/049FJ4D7Xc7LF8ZbOlHOzfvK",
+    "plaintext": "{\"code\":0,\"result\":[{\"did\":\"123\",\"siid\":2,\"piid\":1,\"code\":0,\"value\":true}]}",
+    "cipher_gz_b64": "H3q131NK24eKP8oIK9fFjxiFS3bMooyltFK5Dy2/K0wHQcfHOGtHxeBx/NEMWTQ4",
+    "plaintext_gz": "{\"code\":0,\"result\":{\"ok\":1}}"
+  }
+}

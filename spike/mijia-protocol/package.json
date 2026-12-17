@@ -1,0 +1,16 @@
+{
+  "name": "mijia-protocol-spike",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Clean-room Mijia cloud protocol spike (Node ESM) - validation before porting to ArkTS",
+  "scripts": {
+    "test": "node --test test/crypto.test.mjs",
+    "login": "node src/cli.mjs login",
+    "homes": "node src/cli.mjs homes",
+    "devices": "node src/cli.mjs devices"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "米家助手主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "米家助手"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "米家助手"
+    },
+    {
+      "name": "QuickCardAbility_desc",
+      "value": "米家助手快捷控制服务卡片"
+    },
+    {
+      "name": "quick_card_display_name",
+      "value": "米家助手 · 快捷控制"
+    },
+    {
+      "name": "quick_card_desc",
+      "value": "常用设备一键开关与快捷控制入口"
+    }
+  ]
+}

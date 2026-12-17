@@ -1,0 +1,58 @@
+{
+  "app": {
+    // 签名配置在 Mac 的 DevEco Studio（或 scripts/apply-signing.mjs）中写入，此处不提交任何证书/口令。
+    // 目标：beta 产品（cn.izifeng.www.mijiaBeta）使用测试签名；default 产品（cn.izifeng.www.mijia）使用上架签名。
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        "bundleName": "cn.izifeng.www.mijia",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "targetSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      },
+      {
+        "name": "beta",
+        "bundleName": "cn.izifeng.www.mijiaBeta",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "targetSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "beta"
+          ]
+        }
+      ]
+    }
+  ]
+}

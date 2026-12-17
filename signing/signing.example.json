@@ -1,0 +1,22 @@
+{
+  "beta": {
+    "type": "HarmonyOS",
+    "storeFile": "signing/beta/mijiaBeta.p12",
+    "storePassword": "替换为密钥库密码",
+    "keyAlias": "mijiaBeta",
+    "keyPassword": "替换为密钥密码",
+    "profile": "signing/beta/mijiaBeta.p7b",
+    "certpath": "signing/beta/mijiaBeta.cer",
+    "signAlg": "SHA256withECDSA"
+  },
+  "release": {
+    "type": "HarmonyOS",
+    "storeFile": "signing/release/mijia.p12",
+    "storePassword": "替换为密钥库密码",
+    "keyAlias": "mijia",
+    "keyPassword": "替换为密钥密码",
+    "profile": "signing/release/mijia.p7b",
+    "certpath": "signing/release/mijia.cer",
+    "signAlg": "SHA256withECDSA"
+  }
+}

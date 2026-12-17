@@ -1,0 +1,14 @@
+{
+  "name": "mijia-web-login-spike",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Verified: official Xiaomi web login (SMS code / password) for sid=mijia, exchange cookies for ssecurity + serviceToken, then use the same signed Mijia cloud API as QR login",
+  "scripts": {
+    "login": "node web-login.mjs",
+    "refresh": "node get-auth.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

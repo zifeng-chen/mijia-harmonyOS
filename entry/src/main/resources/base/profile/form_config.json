@@ -1,0 +1,25 @@
+{
+  "forms": [
+    {
+      "name": "QuickCard",
+      "displayName": "$string:quick_card_display_name",
+      "description": "$string:quick_card_desc",
+      "src": "./ets/widget/pages/QuickCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "colorMode": "auto",
+      "isDefault": true,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "10:30",
+      "updateDuration": 0,
+      "defaultDimension": "2*4",
+      "supportDimensions": [
+        "2*4",
+        "4*4"
+      ]
+    }
+  ]
+}
