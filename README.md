@@ -14,6 +14,7 @@
 - [鸿蒙工程与签名指南](docs/鸿蒙工程与签名指南.md) ← **Mac 构建 / 签名先看这篇**
 - [Mac 构建机连接说明](docs/MAC_SSH.md)（`scripts/mac.py` 远程同步 / 构建 / 自检）
 - [MijiaDeck 深度解读](docs/MijiaDeck-深度解读.md)（业务规则、协议、摄像头链路、鸿蒙映射、方案 A 实测）
+- [摄像头技术方案（原项目提取）](docs/摄像头技术方案-原项目提取.md)（MijiaDeck 如何接入摄像头、如何看实时画面、命令/补丁/诊断与鸿蒙拆解）
 - [网页登录可行性实测（方案 A）](spike/web-login/README.md)
 - [协议 Spike（Node，clean-room）](spike/mijia-protocol/README.md)
 
